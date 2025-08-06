@@ -409,6 +409,7 @@ module Bunny
     rescue NoMethodError => e
       puts "@@@@incident"
       puts "NoMethodError: #{e.message}"
+      puts @channel.inspect
       puts @queue_declare_ok.inspect
       puts @queue_declare_ok&.queue&.inspect
     end
